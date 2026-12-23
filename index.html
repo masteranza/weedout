@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weedout for YouTube</title>
-<meta name="description" content="Weedout is a Safari extension that filters out videos YouTube labels as “Made with AI”.">
+<title>Weedout — AI Video Filter</title>
+<meta name="description" content="Hide or dim AI-labeled videos in feeds, search results and playlists with Weedout, an independent Safari extension for Mac.">
 <meta name="theme-color" content="#0b1410">
-<meta property="og:title" content="Weedout for YouTube">
-<meta property="og:description" content="A Safari extension that pulls videos YouTube labels “Made with AI” out of your feed.">
+<meta property="og:title" content="Weedout — AI Video Filter">
+<meta property="og:description" content="Hide or dim AI-labeled videos in feeds, search results and playlists with Weedout, an independent Safari extension for Mac.">
 <meta property="og:url" content="https://masteranza.github.io/weedout/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://masteranza.github.io/weedout/screenshot.png">
 <meta property="og:image:width" content="2560">
 <meta property="og:image:height" content="1600">
-<meta property="og:image:alt" content="Weedout dimming AI-labeled videos in a YouTube search">
+<meta property="og:image:alt" content="Weedout toolbar with Remove selected">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Weedout for YouTube">
-<meta name="twitter:description" content="Pull videos YouTube labels “Made with AI” out of Safari before you click.">
+<meta name="twitter:title" content="Weedout — AI Video Filter">
+<meta name="twitter:description" content="Hide or dim AI-labeled videos in feeds, search results and playlists with Weedout, an independent Safari extension for Mac.">
 <meta name="twitter:image" content="https://masteranza.github.io/weedout/screenshot.png">
 <link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
 <link rel="apple-touch-icon" href="icon-128.png">
@@ -29,12 +29,12 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Weedout AI for Youtube",
-  "description": "Safari extension for macOS that filters videos YouTube labels Made with AI from feeds, search, related videos, playlists and Shorts.",
+  "name": "Weedout — AI Video Filter",
+  "description": "An independent Safari extension that hides or dims AI-labeled videos in feeds, search results and playlists.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "macOS 13.0 or later",
   "image": "https://masteranza.github.io/weedout/screenshot.png",
-  "downloadUrl": "https://apps.apple.com/app/weedout-ai-for-youtube/id6804296217?mt=12",
+  "downloadUrl": "https://apps.apple.com/app/id6804296217?mt=12",
   "offers": {
     "@type": "Offer",
     "price": "1.99",
@@ -53,16 +53,18 @@
     <img src="icon-128.png" alt="Weedout icon: pixel letters “AI” struck through with a red bar" class="mark" width="76" height="76">
     <div>
       <h1>WEEDOUT</h1>
-      <p class="sub">FOR YOUTUBE&ensp;·&ensp;SAFARI&ensp;·&ensp;MACOS</p>
+      <p class="sub">AI VIDEO FILTER&ensp;·&ensp;SAFARI&ensp;·&ensp;MACOS</p>
     </div>
   </header>
 
-  <p class="tag">Videos YouTube labels <span class="strike">“Made&nbsp;with&nbsp;AI”</span> — quietly pulled
-  from your <b>feed</b>, <b>search</b>, <b>related videos</b> and <b>Shorts</b> before you scroll past them.
-  No blocking screens, no drama. The weeds are just gone.</p>
+  <p class="tag">Hide or dim <span class="strike">AI-labeled videos</span> in your <b>feed</b>,
+  <b>search results</b> and <b>playlists</b>. Weedout checks for disclosure badges as you scroll.</p>
+  <p id="compatibility">Weedout works only on the YouTube website in Safari on Mac.
+  The extension is independent and isn’t affiliated with or endorsed by the service.
+  <a href="privacy.html#website-access">How site access works</a></p>
 
   <div class="store-cta">
-    <a class="store-button" href="https://apps.apple.com/app/weedout-ai-for-youtube/id6804296217?mt=12" rel="noopener">
+    <a class="store-button" href="https://apps.apple.com/app/id6804296217?mt=12" rel="noopener">
       GET WEEDOUT — $1.99 ON THE MAC APP STORE
     </a>
     <span>One-time purchase · No subscription · macOS 13+</span>
@@ -77,22 +79,21 @@
       <div class="vid weed w2"><div class="thumb"><span class="chip">AI</span><span class="dur">0:12</span></div><div class="l1"></div><div class="l2"></div></div>
       <div class="vid"><div class="thumb"><span class="dur">24:59</span></div><div class="l1"></div><div class="l2"></div></div>
     </div>
-    <p class="demo-note">Simulated. On a real feed a weed is gone in about half a second — cached ones never sprout at all.</p>
+    <p class="demo-note">Simulated feed. A video may appear briefly while Weedout checks its label.</p>
   </div>
 
   <h2><svg viewBox="0 0 7 7" width="14" height="14" aria-hidden="true"><g fill="#43dd7c"><rect x="1" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="1" y="1" width="2" height="1"/><rect x="4" y="1" width="2" height="1"/><rect x="2" y="2" width="3" height="1"/><rect x="3" y="3" width="1" height="4"/></g></svg>WHAT IT DOES</h2>
   <ul>
     <li><svg viewBox="0 0 7 7" width="13" height="13" aria-hidden="true"><g fill="#43dd7c"><rect x="1" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="1" y="1" width="2" height="1"/><rect x="4" y="1" width="2" height="1"/><rect x="2" y="2" width="3" height="1"/><rect x="3" y="3" width="1" height="4"/></g></svg>
-      <span>Filters AI-labeled videos out of home, search, related, playlists and Shorts shelves</span></li>
+      <span>Hides AI-labeled videos in feeds, search results, related videos and playlists</span></li>
     <li><svg viewBox="0 0 7 7" width="13" height="13" aria-hidden="true"><g fill="#43dd7c"><rect x="1" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="1" y="1" width="2" height="1"/><rect x="4" y="1" width="2" height="1"/><rect x="2" y="2" width="3" height="1"/><rect x="3" y="3" width="1" height="4"/></g></svg>
-      <span>Auto-skips AI-labeled Shorts in the Shorts player (optional)</span></li>
+      <span>Optionally skips AI-labeled clips in the short video player</span></li>
     <li><svg viewBox="0 0 7 7" width="13" height="13" aria-hidden="true"><g fill="#43dd7c"><rect x="1" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="1" y="1" width="2" height="1"/><rect x="4" y="1" width="2" height="1"/><rect x="2" y="2" width="3" height="1"/><rect x="3" y="3" width="1" height="4"/></g></svg>
-      <span>Dim mode wilts weeds in place instead of removing them, so you can verify before you trust it</span></li>
+      <span>Dim mode fades flagged videos and adds an AI tag so you can check each result</span></li>
     <li><svg viewBox="0 0 7 7" width="13" height="13" aria-hidden="true"><g fill="#ee4237"><rect x="1" y="1" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="1" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/></g></svg>
-      <span>No accounts, no tracking, <a href="privacy.html">no data collection</a> — everything runs on your Mac</span></li>
+      <span>No accounts or tracking. <a href="privacy.html">Settings and results stay on your Mac</a></span></li>
   </ul>
-  <p class="fineprint">Detection relies on YouTube’s own “Made with AI” disclosure badge — no guessing,
-  no heuristics, no false accusations. Unlabeled slop is out of scope (for now).</p>
+  <p class="fineprint">Videos without an AI disclosure can slip through.</p>
 
   <h2><svg viewBox="0 0 7 7" width="14" height="14" aria-hidden="true"><g fill="#43dd7c"><rect x="1" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="1" y="1" width="2" height="1"/><rect x="4" y="1" width="2" height="1"/><rect x="2" y="2" width="3" height="1"/><rect x="3" y="3" width="1" height="4"/></g></svg>SUPPORT</h2>
   <p>Questions, bug reports, or a weed that slipped through?<br>
